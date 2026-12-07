@@ -1,0 +1,11 @@
+lower_count = 0
+upper_count = 0
+my_string = "Roses are Red, Violets are Blue"
+
+for char in my_string:
+    if char.isupper():
+        upper_count += 1
+    elif char.islower():
+        lower_count += 1
+
+print("The upper count is {}, and the lower count is {}".format(upper_count, lower_count))
