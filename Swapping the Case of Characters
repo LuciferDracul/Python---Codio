@@ -7,5 +7,5 @@ for char in original_string:
     else:
         modified_string += char.upper()
 
-print("The original string is: {}".format(original_string)
-print("THe modified string is: {}".format(modified_string)
+print("The original string is: {}".format(original_string))
+print("THe modified string is: {}".format(modified_string))
