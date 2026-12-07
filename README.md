@@ -1,3 +1,3 @@
-# Python---Codio
+# Python--Codio
 
 University project, excercises in Python.
