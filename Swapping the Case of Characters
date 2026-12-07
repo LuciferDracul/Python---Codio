@@ -1,0 +1,11 @@
+original_string = "THE BROWN DOG JUMPS over the lazy fox"
+modified_string = ""
+
+for char in original_string:
+    if char.isupper():
+        modified_string += char.lower()
+    else:
+        modified_string += char.upper()
+
+print("The original string is: {}".format(original_string)
+print("THe modified string is: {}".format(modified_string)
