@@ -1,0 +1,5 @@
+txt = input()
+
+div = len(txt) // 2
+print(txt[:div])
+print(txt[div:])
