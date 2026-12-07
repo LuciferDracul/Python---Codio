@@ -1,0 +1,9 @@
+my_string = "The Brown Dog Jumps Over The Lazy Fox"
+vowels = "aeiou"
+count = 0
+
+for char in my_string:
+    if char.lower() in vowels:
+        count += 1
+
+print("The number of vowels in my_string is: {}".format(count))
