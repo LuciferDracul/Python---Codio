@@ -1,0 +1,45 @@
+read_file = open("student_folder/text/read_practice.txt", "r")
+read_file.readlines()
+read_file.close()
+=========================================================================
+read_file = open("student_folder/text/read_practice.txt", "r")
+print(read_file.readlines())
+read_file.close()
+=========================================================================
+with open("student_folder/text/read_practice.txt", "r") as output_file:
+    for line in output_file.readlines():
+        print(line.upper())
+=========================================================================
+with open("student_folder/text/read_practice.txt", "r") as read_file:
+    for line in read_file.readlines():
+        print(line, end="")
+=========================================================================
+with open("student_folder/text/read_practice.txt", "r") as read_file:
+    print(read_file.readline(), end='')
+    print(read_file.readline(), end='')
+=========================================================================
+with open("student_folder/text/read_practice.txt", "r") as read_file:
+    line = read_file.readline()
+    while line != "":
+        print(line)
+        line = read_file.readline()
+=========================================================================
+with open("student_folder/text/read_practice.txt", "r") as read_file:
+    read_file.seek(30)
+    print(read_file.readline())
+    read_file.seek(0)
+    print(read_file.readline())
+=========================================================================
+with open("student_folder/text/read_practice.txt", "r") as read_file:
+    print("First Time")
+    for line in read_file.readlines():
+        print(line, end='')
+    read_file.seek(0)
+    print("\nSecond Time")
+    for line in read_file.readlines():
+        print(line, end='')
+=========================================================================
+with open("student_folder/text/read_practice.txt", "r") as source, open("student_folder/text/destination.txt", "w") as dest:
+    for line in source.readlines():
+        line += "\n"
+        dest.write(line.upper())
