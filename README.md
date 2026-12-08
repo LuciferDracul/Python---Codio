@@ -15,6 +15,7 @@ print(a + int(b))
 can use int to convert str therefore it can be used.
 
 
+
 end='' #newline, stops print function being outputted on new line
 \n 	#escape character, newline
 \'	#prints single quote
@@ -23,7 +24,12 @@ end='' #newline, stops print function being outputted on new line
 \uxxxx	#prints a hexadecimal Unicode character
 
 
-In Python, boolean value are more than just true and false. False has the numerical value of 0, while true has the numerical value of 1. This is why doing math with a boolean does not give you an error message.
+
+In Python, boolean value are more than just true and false. False has the numerical value of 0, while true has the numerical value of 1. 
+This is why doing math with a boolean does not give you an error message.
+
+In Python, boolean value are more than just true and false. False has the numerical value of 0, while true has the numerical value of 1. 
+This is why doing math with a boolean does not give you an error message.
 
 
 /= works similar to += and -=
@@ -32,6 +38,14 @@ False has the value of 0
 
 
 Normal division in Python always returns a float. If you want a whole number, use floor division (//). Floor division does not round up, nor round down. It removes the decimal value from the answer.
+
+
+Python uses PEMDAS for order of operations: Parentheses, Exponents, Multiplication, Division, Addition, and Subtraction.
+
+
+
+Normal division in Python always returns a float. If you want a whole number, use floor division (//). Floor division does not round up, nor round down. It removes the decimal value from the answer.
+
 
 
 Python uses PEMDAS for order of operations: Parentheses, Exponents, Multiplication, Division, Addition, and Subtraction.
@@ -51,12 +65,15 @@ t.rt(t)
 t.lt(t)
 
 turtle.mainloop()
-====================================================================================================
+
+---------------------------------------------------------------------------------------------------
+
 #Using the + operator with strings is called concatenation.
 #Compound Conditional is when using and & or.
 #import random 		random.randint(1, 100) random number between 1 and 100.
 
-====================================================================================================
+---------------------------------------------------------------------------------------------------
+
 NESTLED LOOP:
 for row in range(8):
   for column in range(4):
@@ -65,7 +82,9 @@ for row in range(8):
     else:
       print("OX", end='')
   print("")
-====================================================================================================
+  
+---------------------------------------------------------------------------------------------------
+
 for outer_loop in range(4):
     for inner_loop in range(4):
         t.forward(50)
@@ -74,7 +93,8 @@ for outer_loop in range(4):
 for last_loop in range(4):
         t.forward(50)
         t.rt(90)
-====================================================================================================
+		
+---------------------------------------------------------------------------------------------------
 
 i for i in range(0, 20)
 
@@ -96,13 +116,14 @@ To see if a value is an element of a list, use the in operator.
 .sort(reverse=True)
 .reverse() does not sort the list, it reverses in its current form
 
-====================================================================================================
+---------------------------------------------------------------------------------------------------
 
 sum() sum of all int. doesn't work with str
 min() smallest number in the list, works with str
 max() biggest number in the list
 
-====================================================================================================
+---------------------------------------------------------------------------------------------------
+
 for number in numbers: iterating for as many values there are in the list
 
 
@@ -118,9 +139,13 @@ list_2d = [[1, 2 ,3], [4, 5, 6], [7, 8, 9]]
 	print(list[2]) would print the third list
 	print(list[0][1]) [element][index]
 my_list.append([])
-====================================================================================================
+
+---------------------------------------------------------------------------------------------------
+
 Hexadecimal is a way of representing numbers using a base of 16. The symbols "0 - 9" represent the values zero to nine, and the symbols "a - f" represent the values ten to fifteen. Hexadecimal is often used to denote colors on the web.
-====================================================================================================
+
+---------------------------------------------------------------------------------------------------
+
 import random
 
 numbers = [[random.randint(1, 101) for columns in range(10)] for rows in range(10)]
@@ -133,7 +158,9 @@ for row in numbers:
   for number in row:
     print(f"{number} ", end="") #can add {n..}\t to better format the data
   print()
-====================================================================================================
+  
+---------------------------------------------------------------------------------------------------
+
 for row in numbers:
   row.sort() #for sorting the inner brackets
   print(row)
@@ -148,7 +175,9 @@ for row in numbers:
     if max(row) > largest:
     largest = max(row)
 print(largest)
-====================================================================================================
+
+---------------------------------------------------------------------------------------------------
+
 with open("example.txt") as f:  #opens file
   line = f.readline()    
   //// 
@@ -186,16 +215,22 @@ f2.write("something")
 #REMINDER \n   #is newline
 
 line.split() #splits each word in a line  
-====================================================================================================
+
+---------------------------------------------------------------------------------------------------
+
 .capitalize()		#Capitalises first letter
 .find(item)		#searches for specific value and returns position of where it is
 .split(separator)	#split
 .strip(item)		#returns a trimmed version
 .upper()		#CAPITALISES EVERYTHING
-====================================================================================================
+
+---------------------------------------------------------------------------------------------------
+
 (TUPLES) are like list but immutable
 (TUPLES) cannot have only one value, must have 2 or more.
-====================================================================================================
+
+---------------------------------------------------------------------------------------------------
+
 {SETS} 		behaves like sets in maths, removes duplicates
 .add(item) 	adds item to a set
 .remove(item)	Removes item from a set, raises exception if item is not present in the set
@@ -206,7 +241,9 @@ line.split() #splits each word in a line
 	&	Intersection, values which are found in both
 	-	Set containing elements in first set, reverse if containing in s2
 	^ 	Set containing elements in s1 or 2, but not both
-====================================================================================================
+	
+---------------------------------------------------------------------------------------------------
+
 Dictionary 	Set of key value pairs
 .pop(key)	Removes the key-value pair
 .clear()	Empties the dictionary
@@ -224,7 +261,9 @@ Dictionary 	Set of key value pairs
 > student['level'] = 'UG'
 > student
 {'name': 'Joe Brown', 'subject': 'ITMB', 'level': 'UG'}
-====================================================================================================
+
+---------------------------------------------------------------------------------------------------
+
 import random 	#random.randint()
 import numpy	#numerical python
 import math	#mathematical functions
@@ -232,7 +271,9 @@ import request 	#simple HTTP library
 import scapy	#send, sniff, dissect and forge network packets
 import pwntools	#CTF & exploit development library
 import csv	#imports CSV (Comma Separated Value)
-====================================================================================================
+
+---------------------------------------------------------------------------------------------------
+
 .startswith("") - starts with this word
 .endswith("") - ends with this word
 .strip("") - removes this word from var
@@ -245,16 +286,22 @@ import csv	#imports CSV (Comma Separated Value)
 .isupper() - is upper True/False
 .islower() - is lower True/False
 ", ".join(variable) 	#joins list into ", "
-====================================================================================================
+
+---------------------------------------------------------------------------------------------------
+
 print(id(a) - id returns the object's id.
 is and is not - compares objects IDs
 == and != - compares values
-====================================================================================================
+
+---------------------------------------------------------------------------------------------------
+
 string1 = "zebra"
 string2 = "Zebra"
 if string1 < string2:
     print("{} comes before {}".format(string1, string2)) - can add {index}
-====================================================================================================
+	
+---------------------------------------------------------------------------------------------------
+
 import csv
 csv.writer()		#writes
 csv.reader()		#reads
