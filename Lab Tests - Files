@@ -80,3 +80,14 @@ with open("student_folder/text/encrypted.txt", "r") as source, open("student_fol
                 new_text += SYMBOLS[new_index]
         destination.write(new_text)
         line = source.readline()
+=================================================================================
+with open("student_folder/.labs/myanmar.txt", "r") as file_output:
+    read = file_output.readlines()
+    modified_text = ""
+
+    for line in read:
+        if "Burma" in line:
+            modified_text += line.replace("Burma", "Myanmar")
+        else:
+            modified_text += line
+    print(modified_text)
