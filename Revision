@@ -29,3 +29,20 @@ with open(test_file, "r") as my_file:
     for line in reversed(read):
         print(line, end='')
 ===============================================================================================================
+import sys, csv
+
+test_file = sys.argv[1]
+
+with open(test_file, "r") as my_file:
+    reader = csv.reader(my_file, delimiter="\t")
+    rando = 0
+    o_name = ""
+    next(reader)
+
+    for name, age, career in reader:
+        n_age = int(age)
+        if n_age >= rando:
+            rando = n_age
+            o_name = name
+
+    print("The oldest person is {}.".format(o_name))
