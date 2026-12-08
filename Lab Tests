@@ -1,5 +1,45 @@
+var1 = input()
+
+fir = var1[0]
+las = var1[-1]
+
+print("{} is the first character and {} is the last character".format(fir, las))
+==============================================================================================================================================
+text = input()
+
+for i in range(len(text)):
+    print(text * len(text))
+==============================================================================================================================================
+text = input()
+modified_text = ""
+
+string_u = "u"
+string_l = "l"
+shape = "-"
+
+for char in text:
+    if char.isupper():
+        modified_text += string_u
+    elif char.islower():
+        modified_text += string_l
+    else:
+        modified_text += shape
+
+print(text)
+print(modified_text)
+==============================================================================================================================================
 txt = input()
 
 div = len(txt) // 2
 print(txt[:div])
 print(txt[div:])
+==============================================================================================================================================
+txt = input()
+modified_txt = ""
+
+for i in range(0, len(txt), 2):
+    modified_txt += txt[1 + i]
+    modified_txt += txt[0 + i]
+
+print(modified_txt)
+==============================================================================================================================================
