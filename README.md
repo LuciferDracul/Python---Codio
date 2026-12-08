@@ -2,7 +2,7 @@
 
 University project, excercises in Python.
 
----NOTES:---
+NOTES:
 
 print(type() #prints type of object
 id() #identifier
