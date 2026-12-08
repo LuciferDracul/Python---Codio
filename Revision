@@ -46,3 +46,20 @@ with open(test_file, "r") as my_file:
             o_name = name
 
     print("The oldest person is {}.".format(o_name))
+===============================================================================================================
+import sys, csv
+
+test_file = sys.argv[1]
+
+with open(test_file, "r") as my_file:
+    reader = csv.reader(my_file)
+    sou_hem = []
+    next(reader)
+
+    for City, Country, Latitude, Longitude in reader:
+        n_latitude = int(Latitude)
+        if n_latitude < 0:
+            sou_hem.append(City)
+
+    formatted_cities = ", ".join(sou_hem) + "."
+    print("The following cities are in the Southern Hemisphere: {}".format(formatted_cities))
