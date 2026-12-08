@@ -1,0 +1,82 @@
+text = []    #AN ALTERNATIVE TO SEEK() METHOD
+
+with open("student_folder/.labs/files-lab1.txt", "r") as input_file:
+    text = input_file.readlines()
+
+print(text[0])
+print(text[0].upper())
+=================================================================================
+import csv
+
+with open("student_folder/.labs/files-lab2.csv", "r") as input_file:
+    reader = csv.reader(input_file)
+    for row in reader:
+        total = 0
+        for num in row:
+            total += int(num)
+        print("The total value is: {}".format(total))
+=================================================================================
+import csv
+
+with open("student_folder/.labs/superheroes.csv", "w") as output_file:
+    writer = csv.writer(output_file, lineterminator="\n")
+    writer.writerow(["Superhero", "Power"])
+
+print("Enter 'stop' in name to quit the program")
+while True:
+    name = input("Enther the superhero's name: ")
+    if name == "stop":
+        break
+    power = input("Enter their power power: ")
+=================================================================================
+---CEASAR CIPHER, FIRST PART: ENCRYPTION---
+with open("student_folder/.labs/source.txt", "r") as source, open("student_folder/text/encrypted.txt", "w") as destination:
+    key = 3
+    mode = "encrypt"
+    SYMBOLS = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890 !?.-;"
+    new_text = ""
+    line = source.readline()
+    while line != "":
+        for char in line:
+            if char in SYMBOLS:
+                char_index = SYMBOLS.find(char)
+
+                if mode == "encrypt":
+                    new_index = char_index + key
+                elif mode == "decrypt":
+                    new_index = char_index - key
+
+                if new_index >= len(SYMBOLS):
+                    new_index -= len(SYMBOLS)
+                elif new_index < 0:
+                    new_index += len(SYMBOLS)
+
+                new_text += SYMBOLS[new_index]
+        destination.write(new_text)
+        line = source.readline()
+=================================================================================
+---CEASAR CIPHER, FIRST PART: DECRYPTION---
+with open("student_folder/text/encrypted.txt", "r") as source, open("student_folder/text/decrypted.txt", "w") as destination:
+    key = 3
+    mode = "decrypt"
+    SYMBOLS = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890 !?.-;"
+    new_text = ""
+    line = source.readline()
+    while line != "":
+        for char in line:
+            if char in SYMBOLS:
+                char_index = SYMBOLS.find(char)
+
+                if mode == "encrypt":
+                    new_index = char_index + key
+                elif mode == "decrypt":
+                    new_index = char_index - key
+
+                if new_index >= len(SYMBOLS):
+                    new_index -= len(SYMBOLS)
+                elif new_index < 0:
+                    new_index += len(SYMBOLS)
+
+                new_text += SYMBOLS[new_index]
+        destination.write(new_text)
+        line = source.readline()
