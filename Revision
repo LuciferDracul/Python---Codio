@@ -19,3 +19,13 @@ with open(test_file, "r") as input_file:
 
 print("{} {} {} {}".format(total1/row_count, total2/row_count, total3/row_count, total4/row_count))
 ===============================================================================================================
+import sys
+
+test_file = sys.argv[1]
+
+with open(test_file, "r") as my_file:
+    read = my_file.readlines()
+
+    for line in reversed(read):
+        print(line, end='')
+===============================================================================================================
