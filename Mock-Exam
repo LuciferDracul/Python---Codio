@@ -1,0 +1,57 @@
+## FUNCTIONS FOR EXERCISE 1
+def first_digit(num):
+    return int(num[0])
+
+def percentages(nums):
+  total = 0
+  per = []
+  for n in nums:
+    total+=n
+  
+  for n in nums:
+    per.append(n/total*100)
+  return per
+
+def first_stats(filename):
+  numbers = []
+  stats = [0]*10
+  with open(filename) as f:
+    for line in f:
+      numbers.append(line)
+  for n in numbers:
+    print(n)
+    digit = first_digit(n)
+    print (digit)
+    stats[digit]+=1
+
+  return percentages(stats)
+
+## FUNCTIONS FOR EXERCISE 2
+def get_personal_allowance(income):
+  allowance = 12570
+  if income > 125140:
+    allowance = 0
+  else:
+    income -= 100000
+    if income >0:
+      allowance -= income//2
+  return allowance
+
+  
+
+def get_income_tax(income):
+  allowance = get_personal_allowance(income)
+  tax = 0
+  if income > 125140:
+    additional  = income-125140
+    tax += additional *0.45
+    income -= additional
+    print(income)
+  if income > 37700+allowance:
+    higher = income -37700 - allowance
+    tax += higher * 0.4
+    income -= higher
+    print(income)
+  tax += (income - allowance)*0.2 
+
+  return tax
