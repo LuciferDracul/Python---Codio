@@ -1,0 +1,57 @@
+import csv
+
+with open("student_folder/csv/monty_python_movies.csv", "r") as input_file:
+    reader = csv.reader(input_file)
+    for row in reader:
+        print(row)
+================================================================================
+import csv
+
+with open("student_folder/csv/monty_python_movies.csv", "r") as input_file:
+    reader = csv.reader(input_file)
+    next(reader)    #skip the header row
+    for row in reader:
+        print(row)
+================================================================================
+import csv
+
+with open("student_folder/csv/home_runs.csv", "r") as input_file:
+    reader = csv.reader(input_file)
+    for row in reader:
+        print("{:<15} \t {:<9} \t {:^12}".format(row[0], row[1], row[2]))
+================================================================================
+import csv
+
+with open("student_folder/csv/home_runs.csv", "r") as input_file:
+    reader = csv.reader(input_file)
+    next(reader)
+    for name, hr, active in reader:
+        print("{} hit {} home runs".format(name, hr))
+================================================================================
+import csv
+
+with open("student_folder/csv/data_with_tabs.csv") as input_file:
+    reader = csv.reader(input_file, delimiter="\t")
+    for row in reader:
+        print(row)
+================================================================================
+import csv
+
+with open("student_folder/csv/write_practice.txt", "w") as output_file:
+    writer = csv.writer(output_file, lineterminator="\n")
+    writer.writerow(["Greeting", "Language"])
+    writer.writerow(["Hello", "English"])
+    writer.writerow(["Bonjour", "French"])
+    writer.writerow(["Hola", "Spanish"])
+    writer.writerow(["Namaste", "Hindi"])
+================================================================================
+import csv
+
+with open("student_folder/csv/write_practice.txt", "w") as output_file:
+    writer = csv.writer(output_file, delimiter="\t")
+    writer.writerows([
+      ["Artist", "Albums", "Copies"],
+      ["Michael Jackson", "Thriller", "47 million"],
+      ["Eagles", "Their Greatest Hits 1971-1975", "38 million"],
+      ["Eagles", "Hotel California", "26 million"]
+    ])
