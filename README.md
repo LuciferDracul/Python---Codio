@@ -14,7 +14,7 @@ b = "3"
 print(a + int(b))
 can use int to convert str therefore it can be used.
 
----------------------------------------------------------------------------------------------------
+
 
 end='' #newline, stops print function being outputted on new line
 \n 	#escape character, newline
@@ -23,25 +23,33 @@ end='' #newline, stops print function being outputted on new line
 \t	#prints a tab (spacing)
 \uxxxx	#prints a hexadecimal Unicode character
 
----------------------------------------------------------------------------------------------------
 
-In Python, boolean value are more than just true and false. False has the numerical value of 0, while true has the numerical value of 1. This is why doing math with a boolean does not give you an error message.
 
----------------------------------------------------------------------------------------------------
+In Python, boolean value are more than just true and false. False has the numerical value of 0, while true has the numerical value of 1. 
+This is why doing math with a boolean does not give you an error message.
+
+In Python, boolean value are more than just true and false. False has the numerical value of 0, while true has the numerical value of 1. 
+This is why doing math with a boolean does not give you an error message.
+
 
 /= works similar to += and -=
 True has the value of 1
 False has the value of 0
 
----------------------------------------------------------------------------------------------------
 
 Normal division in Python always returns a float. If you want a whole number, use floor division (//). Floor division does not round up, nor round down. It removes the decimal value from the answer.
 
----------------------------------------------------------------------------------------------------
 
 Python uses PEMDAS for order of operations: Parentheses, Exponents, Multiplication, Division, Addition, and Subtraction.
 
----------------------------------------------------------------------------------------------------
+
+
+Normal division in Python always returns a float. If you want a whole number, use floor division (//). Floor division does not round up, nor round down. It removes the decimal value from the answer.
+
+
+
+Python uses PEMDAS for order of operations: Parentheses, Exponents, Multiplication, Division, Addition, and Subtraction.
+
 
 import turtle
 
